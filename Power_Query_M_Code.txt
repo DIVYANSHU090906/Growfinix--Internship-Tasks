@@ -1,0 +1,21 @@
+let
+    Source = Excel.CurrentWorkbook(){[Name="Table1"]}[Content],
+    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Order_ID", type text}, {"Order_Date", type datetime}, {"City", type text}, {"City_Zone", type text}, {"Dark_Store_ID", type text}, {"Rider_ID", type text}, {"Order_Status", type text}, {"Order_Placed_Time", type datetime}, {"Delivered_Time", type datetime}, {"Cancellation_Reason", type text}}),
+    #"Trimmed Text" = Table.TransformColumns(#"Changed Type",{{"Order_ID", Text.Trim, type text}, {"City", Text.Trim, type text}, {"City_Zone", Text.Trim, type text}, {"Order_Status", Text.Trim, type text}, {"Cancellation_Reason", Text.Trim, type text}}),
+    #"Cleaned Text" = Table.TransformColumns(#"Trimmed Text",{{"City", Text.Clean, type text}, {"City_Zone", Text.Clean, type text}, {"Order_Status", Text.Clean, type text}, {"Cancellation_Reason", Text.Clean, type text}}),
+    #"Capitalized Each Word" = Table.TransformColumns(#"Cleaned Text",{{"City", Text.Proper, type text}, {"City_Zone", Text.Proper, type text}, {"Order_Status", Text.Proper, type text}, {"Cancellation_Reason", Text.Proper, type text}}),
+    #"Filtered Rows" = Table.SelectRows(#"Capitalized Each Word", each true),
+    #"Added Custom" = Table.AddColumn(#"Filtered Rows", "Delivery_Time_Check.", each if [Order_Status] = "Delivered" and [Delivered_Time] < [Order_Placed_Time]
+then "Invalid"
+else "Valid"),
+    #"Filtered Rows1" = Table.SelectRows(#"Added Custom", each true),
+    #"Added Custom1" = Table.AddColumn(#"Filtered Rows1", "Delivery_Duration_Minutes", each if [Order_Status] = "Delivered" then
+    Duration.TotalMinutes([Delivered_Time] - [Order_Placed_Time])
+else
+    null),
+    #"Added Custom2" = Table.AddColumn(#"Added Custom1", "SLA_Status", each if [Order_Status] <> "Delivered" then "Not Applicable"
+else if [Delivery_Duration_Minutes] <= 10 then "Within SLA"
+else "Breached SLA"),
+    #"Filtered Rows2" = Table.SelectRows(#"Added Custom2", each true)
+in
+    #"Filtered Rows2"

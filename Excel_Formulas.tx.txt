@@ -1,0 +1,9 @@
+
+1. Order Hour:
+=HOUR([@[Order_Placed_Time]])
+
+2. SLA Compliance:
+='PIVOT TABLE 1'!B6/('PIVOT TABLE 1'!B4+'PIVOT TABLE 1'!B6)
+
+3. SLA Breach Percentage:
+='PIVOT TABLE 1'!B4/('PIVOT TABLE 1'!B4+'PIVOT TABLE 1'!B6)
