@@ -1,0 +1,4 @@
+"payment_status","total_payments","percentage"
+successful,256,85.33
+failed,27,9.00
+pending,17,5.67
