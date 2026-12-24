@@ -1,0 +1,101 @@
+customer_id,customer_name,email,signup_date,country,company_name
+1,Ryan Mehta,ryan.mehta@apexflow.com,2025-10-09,Germany,ApexFlow
+2,James Joshi,james.joshi@stratosanalytics.com,2026-07-13,United States,StratosAnalytics
+3,Grace Fischer,grace.fischer@apexsystems.com,2025-04-06,Germany,ApexSystems
+4,James Thomas,james.thomas@brightsystems.com,2026-07-29,Germany,BrightSystems
+5,Nora Harris,nora.harris@stratosventures.com,2026-03-06,Germany,StratosVentures
+6,Carlos Lee,carlos.lee@cloudworks.com,2025-01-07,United Kingdom,CloudWorks
+7,David Fischer,david.fischer@datasolutions.com,2025-06-09,Germany,DataSolutions
+8,Caleb Sato,caleb.sato@novaanalytics.com,2026-01-25,United States,NovaAnalytics
+9,Haruto Suzuki,haruto.suzuki@brightsolutions.com,2025-02-14,Japan,BrightSolutions
+10,Benjamin Mehta,benjamin.mehta@vanguardcloud.com,2025-03-22,France,VanguardCloud
+11,Ethan White,ethan.white@brightglobal.com,2026-01-06,Netherlands,BrightGlobal
+12,Noah Lewis,noah.lewis@novasystems.com,2025-08-22,Canada,NovaSystems
+13,Neha Jones,neha.jones@optianalytics.com,2026-01-25,Canada,OptiAnalytics
+14,Sofia White,sofia.white@optidynamics.com,2025-06-16,Australia,OptiDynamics
+15,Haruto Brown,haruto.brown@zenithsolutions.com,2025-03-15,Netherlands,ZenithSolutions
+16,Ryan Smith,ryan.smith@coreflow.com,2025-09-08,United Kingdom,CoreFlow
+17,Sofia Mueller,sofia.mueller@cloudglobal.com,2026-07-25,Germany,CloudGlobal
+18,Riley Tanaka,riley.tanaka@optiworks.com,2025-02-27,Germany,OptiWorks
+19,Rohan Tanaka,rohan.tanaka@finsolutions.com,2025-03-09,Germany,FinSolutions
+20,Alexander Lewis,alexander.lewis@datatech.com,2026-05-27,Singapore,DataTech
+21,Layla Meyer,layla.meyer@vertexsolutions.com,2025-05-23,Germany,VertexSolutions
+22,Eleanor Jackson,eleanor.jackson@coresolutions.com,2026-08-22,Singapore,CoreSolutions
+23,Grace Schmidt,grace.schmidt@datatech.com,2025-05-22,France,DataTech
+24,Valentina Reddy,valentina.reddy@nexsystems.com,2025-04-23,United Kingdom,NexSystems
+25,Ryan Smith,ryan.smith@nexmetrics.com,2026-03-09,Netherlands,NexMetrics
+26,Vikram Mueller,vikram.mueller@findigital.com,2026-04-25,France,FinDigital
+27,Lucas Jackson,lucas.jackson@optisystems.com,2025-04-28,France,OptiSystems
+28,Caleb Davis,caleb.davis@nexmetrics.com,2025-12-15,United States,NexMetrics
+29,Ethan Fischer,ethan.fischer@vertexsoftware.com,2025-01-04,Canada,VertexSoftware
+30,Daniel Young,daniel.young@vertexventures.com,2025-04-19,Canada,VertexVentures
+31,Ryan Thomas,ryan.thomas@brighttech.com,2025-06-06,Australia,BrightTech
+32,Caleb Smith,caleb.smith@coreworks.com,2026-06-28,India,CoreWorks
+33,Samuel Tanaka,samuel.tanaka@syncsystems.com,2025-04-25,Australia,SyncSystems
+34,Charlotte Garcia,charlotte.garcia@apextech.com,2026-08-04,United States,ApexTech
+35,Neha Robinson,neha.robinson@syncai.com,2025-03-12,France,SyncAI
+36,Lillian Joshi,lillian.joshi@vertexmetrics.com,2026-05-02,France,VertexMetrics
+37,Liam Miller,liam.miller@coreai.com,2026-09-14,Singapore,CoreAI
+38,Olivia Moore,olivia.moore@nexflow.com,2025-07-25,Canada,NexFlow
+39,Hannah Sanchez,hannah.sanchez@zenithdynamics.com,2026-03-25,France,ZenithDynamics
+40,Carlos Mehta,carlos.mehta@pulsetech.com,2025-03-07,Australia,PulseTech
+41,Priya Lee,priya.lee@coretech.com,2026-08-26,Germany,CoreTech
+42,Aarav Iyer,aarav.iyer@stratosmetrics.com,2025-03-02,Germany,StratosMetrics
+43,Vikram Verma,vikram.verma@optidynamics.com,2025-03-14,France,OptiDynamics
+44,Sophia Davis,sophia.davis@zenithsoftware.com,2025-08-08,France,ZenithSoftware
+45,Siddharth Robinson,siddharth.robinson@vanguardglobal.com,2026-08-08,Netherlands,VanguardGlobal
+46,Mateo Garcia,mateo.garcia@nexsoftware.com,2026-02-21,Germany,NexSoftware
+47,Arjun Gupta,arjun.gupta@zenithcloud.com,2025-12-29,Singapore,ZenithCloud
+48,Felix Meyer,felix.meyer@optiflow.com,2025-02-25,United States,OptiFlow
+49,Ananya Schmidt,ananya.schmidt@stratosdynamics.com,2025-04-22,Germany,StratosDynamics
+50,Noah Williams,noah.williams@coresoftware.com,2025-05-24,Singapore,CoreSoftware
+51,Emma Davis,emma.davis@synctech.com,2025-03-19,Japan,SyncTech
+52,Zoe Gupta,zoe.gupta@apexmetrics.com,2026-07-08,India,ApexMetrics
+53,Neha Young,neha.young@optitech.com,2025-06-20,Singapore,OptiTech
+54,Valentina Wilson,valentina.wilson@pulseai.com,2026-02-15,India,PulseAI
+55,Liam Mueller,liam.mueller@apexcloud.com,2025-09-29,Japan,ApexCloud
+56,Ethan Fischer,ethan.fischer@stratosflow.com,2026-07-24,Japan,StratosFlow
+57,Meera Williams,meera.williams@cloudtech.com,2025-03-01,Netherlands,CloudTech
+58,Eleanor Moore,eleanor.moore@apexflow.com,2025-11-18,India,ApexFlow
+59,Ananya Lee,ananya.lee@syncventures.com,2026-06-28,United Kingdom,SyncVentures
+60,Ananya Thomas,ananya.thomas@novaai.com,2025-07-10,United States,NovaAI
+61,Samuel Iyer,samuel.iyer@zenithai.com,2025-08-29,Singapore,ZenithAI
+62,Kavya Martin,kavya.martin@pulsedigital.com,2026-09-01,India,PulseDigital
+63,Aria Reddy,aria.reddy@finmetrics.com,2026-08-21,Netherlands,FinMetrics
+64,Chloe Tanaka,chloe.tanaka@vanguardsolutions.com,2025-07-29,Australia,VanguardSolutions
+65,Sophia Miller,sophia.miller@finlabs.com,2025-11-04,Japan,FinLabs
+66,Kenji Young,kenji.young@vanguardanalytics.com,2025-01-10,Japan,VanguardAnalytics
+67,Aria Martin,aria.martin@novaanalytics.com,2026-07-05,Germany,NovaAnalytics
+68,Daniel Miller,daniel.miller@vertexglobal.com,2025-12-24,United States,VertexGlobal
+69,Sophia Takahashi,sophia.takahashi@cloudlabs.com,2026-03-25,France,CloudLabs
+70,Nora Martinez,nora.martinez@brightworks.com,2026-06-26,India,BrightWorks
+71,Nathan Jackson,nathan.jackson@cloudglobal.com,2025-04-17,United Kingdom,CloudGlobal
+72,Lucas Mehta,lucas.mehta@vanguardanalytics.com,2026-07-21,United Kingdom,VanguardAnalytics
+73,Mia Rodriguez,mia.rodriguez@brighttech.com,2025-12-18,Germany,BrightTech
+74,Riley White,riley.white@optisolutions.com,2026-06-02,Japan,OptiSolutions
+75,Lucas Nair,lucas.nair@novametrics.com,2026-03-10,Canada,NovaMetrics
+76,Rohan Sharma,rohan.sharma@dataworks.com,2025-05-14,Canada,DataWorks
+77,Liam Walker,liam.walker@syncventures.com,2026-03-14,France,SyncVentures
+78,Aarav Mehta,aarav.mehta@novaglobal.com,2025-06-02,France,NovaGlobal
+79,Rohan Takahashi,rohan.takahashi@brightventures.com,2025-06-01,Singapore,BrightVentures
+80,Siddharth Verma,siddharth.verma@clouddynamics.com,2025-02-10,Australia,CloudDynamics
+81,Olivia Clark,olivia.clark@pulsemetrics.com,2025-04-16,Australia,PulseMetrics
+82,Lillian Jackson,lillian.jackson@vanguardai.com,2026-02-21,Netherlands,VanguardAI
+83,Eleanor Kulkarni,eleanor.kulkarni@vanguardglobal.com,2025-08-31,United Kingdom,VanguardGlobal
+84,Emma Schneider,emma.schneider@apexlabs.com,2025-12-07,Singapore,ApexLabs
+85,Nathan Walker,nathan.walker@nextech.com,2025-10-01,United Kingdom,NexTech
+86,David Gupta,david.gupta@finai.com,2025-02-09,Japan,FinAI
+87,James Williams,james.williams@optiglobal.com,2026-04-17,Australia,OptiGlobal
+88,Charlotte Jones,charlotte.jones@pulsesystems.com,2025-07-17,Singapore,PulseSystems
+89,Yuki Davis,yuki.davis@optianalytics.com,2025-10-13,Australia,OptiAnalytics
+90,Layla Thomas,layla.thomas@finmetrics.com,2026-07-04,Australia,FinMetrics
+91,Priya Mehta,priya.mehta@vanguardsolutions.com,2025-07-02,Netherlands,VanguardSolutions
+92,Lucas Verma,lucas.verma@novadigital.com,2026-03-21,Australia,NovaDigital
+93,Joseph Tanaka,joseph.tanaka@findigital.com,2026-06-08,United States,FinDigital
+94,Lukas Martin,lukas.martin@pulsesolutions.com,2025-02-15,Singapore,PulseSolutions
+95,Aarav Taylor,aarav.taylor@vanguardworks.com,2026-07-06,Germany,VanguardWorks
+96,Sakura Fischer,sakura.fischer@novametrics.com,2025-12-05,Netherlands,NovaMetrics
+97,Kenji Sanchez,kenji.sanchez@optianalytics.com,2025-11-04,France,OptiAnalytics
+98,Charlotte Sanchez,charlotte.sanchez@findynamics.com,2026-02-17,Canada,FinDynamics
+99,Zoe Joshi,zoe.joshi@pulsecloud.com,2026-01-24,United Kingdom,PulseCloud
+100,Aria Martin,aria.martin@cloudcloud.com,2026-07-16,India,CloudCloud

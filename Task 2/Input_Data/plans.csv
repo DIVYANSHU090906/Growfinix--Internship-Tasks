@@ -1,0 +1,5 @@
+plan_id,plan_name,monthly_price,billing_cycle,created_at
+1,Starter,29.0,monthly,2025-01-01
+2,Growth,79.0,monthly,2025-01-01
+3,Professional,199.0,monthly,2025-01-01
+4,Enterprise,499.0,annual,2025-01-01
