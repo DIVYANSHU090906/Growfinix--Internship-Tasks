@@ -1,0 +1,10 @@
+city,state_code,ev_registrations,charging_stations,total_chargers,ev_per_charging_station,priority
+Amravati,MH,32452,14,18,2318.0,1
+Bhubaneswar,OD,42350,34,57,1245.5882352941176,2
+Ahmadnagar,MH,35547,30,31,1184.9,3
+Mysuru,KA,46442,40,48,1161.05,4
+Visakhapatnam,AP,34071,37,42,920.8378378378378,5
+Hyderabad,TS,92810,224,373,414.33035714285717,6
+Jaipur,RJ,55640,140,191,397.42857142857144,7
+Delhi,DL,332836,1965,3474,169.3821882951654,8
+Bengaluru,KA,100431,4443,6437,22.60432140445645,9

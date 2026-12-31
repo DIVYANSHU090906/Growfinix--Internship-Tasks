@@ -1,0 +1,153 @@
+vehicle_class,electric_bov,pure_ev,total,type,vehicle_category
+Adapted Vehicle,38,95,133,Non-Transport,Other / Unclassified
+Agricultural Tractor,0,0,0,Non-Transport,Other / Unclassified
+Ambulance,0,0,0,Non-Transport,Other / Unclassified
+Animal Ambulance,0,0,0,Non-Transport,Other / Unclassified
+Armoured/Specialised Vehicle,0,0,0,Non-Transport,Other / Unclassified
+Articulated Vehicle,0,0,0,Non-Transport,Other / Unclassified
+Auxiliary Trailer,0,0,0,Non-Transport,Other / Unclassified
+Breakdown Van,0,0,0,Non-Transport,Other / Unclassified
+Bulldozer,0,0,0,Non-Transport,Other / Unclassified
+Bus,0,0,0,Non-Transport,Other / Unclassified
+Camper Van / Trailer,0,0,0,Non-Transport,Other / Unclassified
+Camper Van / Trailer (Private Use),0,0,0,Non-Transport,Other / Unclassified
+Cash Van,0,0,0,Non-Transport,Other / Unclassified
+Construction Equipment Vehicle,0,0,0,Non-Transport,Other / Unclassified
+Construction Equipment Vehicle (Commercial),0,0,0,Non-Transport,Other / Unclassified
+Crane Mounted Vehicle,0,0,0,Non-Transport,Other / Unclassified
+Dumper,0,0,0,Non-Transport,Other / Unclassified
+Earth Moving Equipment,0,0,0,Non-Transport,Other / Unclassified
+Educational Institution Bus,0,0,0,Non-Transport,Other / Unclassified
+Excavator (Commercial),0,0,0,Non-Transport,Other / Unclassified
+Excavator (NT),0,0,0,Non-Transport,Other / Unclassified
+Fire Fighting Vehicle,0,0,0,Non-Transport,Other / Unclassified
+Fire Tenders,0,0,0,Non-Transport,Other / Unclassified
+Fork Lift,0,0,0,Non-Transport,Other / Unclassified
+Goods Carrier,0,0,0,Non-Transport,Other / Unclassified
+Harvester,0,0,0,Non-Transport,Other / Unclassified
+Hearses,0,0,0,Non-Transport,Other / Unclassified
+Library Van,0,0,0,Non-Transport,Other / Unclassified
+Luxury Cab,0,0,0,Non-Transport,4-Wheeler
+M-Cycle/Scooter,205759,1086776,1292535,Non-Transport,2-Wheeler
+M-Cycle/Scooter-With Side Car,36,277,313,Non-Transport,2-Wheeler
+Maxi Cab,0,0,0,Non-Transport,4-Wheeler
+Mobile Canteen,0,0,0,Non-Transport,Other / Unclassified
+Mobile Clinic,0,0,0,Non-Transport,Other / Unclassified
+Mobile Workshop,0,0,0,Non-Transport,Other / Unclassified
+Modular Hydraulic Trailer,0,0,0,Non-Transport,Other / Unclassified
+Moped,3147,23860,27007,Non-Transport,2-Wheeler
+Motor Cab,0,0,0,Non-Transport,4-Wheeler
+Motor Car,51466,136282,187748,Non-Transport,4-Wheeler
+Motor Caravan,0,0,0,Non-Transport,Other / Unclassified
+Motor Cycle/Scooter-SideCar(T),0,0,0,Non-Transport,2-Wheeler
+Motor Cycle/Scooter-Used For Hire,0,0,0,Non-Transport,2-Wheeler
+Motor Cycle/Scooter-With Trailer,0,0,0,Non-Transport,Other / Unclassified
+Motorised Cycle (CC 25cc),1880,9212,11092,Non-Transport,2-Wheeler
+Omni Bus,0,0,0,Non-Transport,Other / Unclassified
+Omni Bus (Private Use),0,0,0,Non-Transport,Other / Unclassified
+Power Tiller,0,0,0,Non-Transport,Other / Unclassified
+Power Tiller (Commercial),0,0,0,Non-Transport,Other / Unclassified
+Private Service Vehicle,0,0,0,Non-Transport,Other / Unclassified
+Private Service Vehicle (Individual Use),0,3,3,Non-Transport,Other / Unclassified
+Puller Tractor,0,0,0,Non-Transport,Other / Unclassified
+Quadricycle (Commercial),0,0,0,Non-Transport,Other / Unclassified
+Quadricycle (Private),0,0,0,Non-Transport,Other / Unclassified
+Recovery Vehicle,0,0,0,Non-Transport,Other / Unclassified
+Road Roller,0,0,0,Non-Transport,Other / Unclassified
+School Bus,0,0,0,Non-Transport,Other / Unclassified
+Semi-Trailer (Commercial),0,0,0,Non-Transport,Other / Unclassified
+Snorked Ladders,0,0,0,Non-Transport,Other / Unclassified
+Three Wheeler (Goods),0,0,0,Non-Transport,Other / Unclassified
+Three Wheeler (Passenger),0,0,0,Non-Transport,Other / Unclassified
+Three Wheeler (Personal),0,0,0,Non-Transport,Other / Unclassified
+Tow Truck,0,0,0,Non-Transport,Other / Unclassified
+Tower Wagon,0,0,0,Non-Transport,Other / Unclassified
+Tractor (Commercial),0,0,0,Non-Transport,Other / Unclassified
+Tractor-Trolley(Commercial),0,0,0,Non-Transport,Other / Unclassified
+Trailer (Agricultural),0,0,0,Non-Transport,Other / Unclassified
+Trailer (Commercial),0,0,0,Non-Transport,Other / Unclassified
+Trailer For Personal Use,0,0,0,Non-Transport,Other / Unclassified
+Tree Trimming Vehicle,0,0,0,Non-Transport,Other / Unclassified
+Vehicle Fitted With Compressor,0,0,0,Non-Transport,Other / Unclassified
+Vehicle Fitted With Generator,0,0,0,Non-Transport,Other / Unclassified
+Vehicle Fitted With Rig,0,0,0,Non-Transport,Other / Unclassified
+Vintage Motor Vehicle,0,0,0,Non-Transport,Other / Unclassified
+X-Ray Van,0,0,0,Non-Transport,Other / Unclassified
+e-Rickshaw with Cart (G),0,0,0,Non-Transport,Other / Unclassified
+e-Rickshaw(P),0,0,0,Non-Transport,Other / Unclassified
+Adapted Vehicle,0,0,0,Transport,Other / Unclassified
+Agricultural Tractor,0,0,0,Transport,Other / Unclassified
+Ambulance,0,0,0,Transport,Other / Unclassified
+Animal Ambulance,0,0,0,Transport,Other / Unclassified
+Armoured/Specialised Vehicle,0,0,0,Transport,Other / Unclassified
+Articulated Vehicle,0,0,0,Transport,Other / Unclassified
+Auxiliary Trailer,0,0,0,Transport,Other / Unclassified
+Breakdown Van,0,0,0,Transport,Other / Unclassified
+Bulldozer,0,0,0,Transport,Other / Unclassified
+Bus,0,0,0,Transport,Other / Unclassified
+Camper Van / Trailer,0,0,0,Transport,Other / Unclassified
+Camper Van / Trailer (Private Use),0,0,0,Transport,Other / Unclassified
+Cash Van,0,0,0,Transport,Other / Unclassified
+Construction Equipment Vehicle,0,0,0,Transport,Other / Unclassified
+Construction Equipment Vehicle (Commercial),0,0,0,Transport,Other / Unclassified
+Crane Mounted Vehicle,0,0,0,Transport,Other / Unclassified
+Dumper,0,0,0,Transport,Other / Unclassified
+Earth Moving Equipment,0,0,0,Transport,Other / Unclassified
+Educational Institution Bus,0,0,0,Transport,Other / Unclassified
+Excavator (Commercial),0,0,0,Transport,Other / Unclassified
+Excavator (NT),0,0,0,Transport,Other / Unclassified
+Fire Fighting Vehicle,0,0,0,Transport,Other / Unclassified
+Fire Tenders,0,0,0,Transport,Other / Unclassified
+Fork Lift,0,0,0,Transport,Other / Unclassified
+Goods Carrier,0,0,0,Transport,Other / Unclassified
+Harvester,0,0,0,Transport,Other / Unclassified
+Hearses,0,0,0,Transport,Other / Unclassified
+Library Van,0,0,0,Transport,Other / Unclassified
+Luxury Cab,32,345,377,Transport,4-Wheeler
+M-Cycle/Scooter,0,0,0,Transport,2-Wheeler
+M-Cycle/Scooter-With Side Car,0,0,0,Transport,2-Wheeler
+Maxi Cab,0,46,46,Transport,4-Wheeler
+Mobile Canteen,0,0,0,Transport,Other / Unclassified
+Mobile Clinic,0,0,0,Transport,Other / Unclassified
+Mobile Workshop,0,0,0,Transport,Other / Unclassified
+Modular Hydraulic Trailer,0,0,0,Transport,Other / Unclassified
+Moped,0,0,0,Transport,2-Wheeler
+Motor Cab,3210,4834,8044,Transport,4-Wheeler
+Motor Car,0,0,0,Transport,4-Wheeler
+Motor Caravan,0,0,0,Transport,Other / Unclassified
+Motor Cycle/Scooter-SideCar(T),2,9,11,Transport,2-Wheeler
+Motor Cycle/Scooter-Used For Hire,5337,5903,11240,Transport,2-Wheeler
+Motor Cycle/Scooter-With Trailer,0,0,0,Transport,Other / Unclassified
+Motorised Cycle (CC 25cc),0,0,0,Transport,2-Wheeler
+Omni Bus,0,0,0,Transport,Other / Unclassified
+Omni Bus (Private Use),0,0,0,Transport,Other / Unclassified
+Power Tiller,0,0,0,Transport,Other / Unclassified
+Power Tiller (Commercial),0,0,0,Transport,Other / Unclassified
+Private Service Vehicle,0,0,0,Transport,Other / Unclassified
+Private Service Vehicle (Individual Use),0,0,0,Transport,Other / Unclassified
+Puller Tractor,0,0,0,Transport,Other / Unclassified
+Quadricycle (Commercial),0,0,0,Transport,Other / Unclassified
+Quadricycle (Private),0,0,0,Transport,Other / Unclassified
+Recovery Vehicle,0,0,0,Transport,Other / Unclassified
+Road Roller,0,0,0,Transport,Other / Unclassified
+School Bus,0,0,0,Transport,Other / Unclassified
+Semi-Trailer (Commercial),0,0,0,Transport,Other / Unclassified
+Snorked Ladders,0,0,0,Transport,Other / Unclassified
+Three Wheeler (Goods),0,0,0,Transport,Other / Unclassified
+Three Wheeler (Passenger),0,0,0,Transport,Other / Unclassified
+Three Wheeler (Personal),0,0,0,Transport,Other / Unclassified
+Tow Truck,0,0,0,Transport,Other / Unclassified
+Tower Wagon,0,0,0,Transport,Other / Unclassified
+Tractor (Commercial),0,0,0,Transport,Other / Unclassified
+Tractor-Trolley(Commercial),0,0,0,Transport,Other / Unclassified
+Trailer (Agricultural),0,0,0,Transport,Other / Unclassified
+Trailer (Commercial),0,0,0,Transport,Other / Unclassified
+Trailer For Personal Use,0,0,0,Transport,Other / Unclassified
+Tree Trimming Vehicle,0,0,0,Transport,Other / Unclassified
+Vehicle Fitted With Compressor,0,0,0,Transport,Other / Unclassified
+Vehicle Fitted With Generator,0,0,0,Transport,Other / Unclassified
+Vehicle Fitted With Rig,0,0,0,Transport,Other / Unclassified
+Vintage Motor Vehicle,0,0,0,Transport,Other / Unclassified
+X-Ray Van,0,0,0,Transport,Other / Unclassified
+e-Rickshaw with Cart (G),0,0,0,Transport,Other / Unclassified
+e-Rickshaw(P),0,0,0,Transport,Other / Unclassified

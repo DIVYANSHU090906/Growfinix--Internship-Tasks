@@ -1,0 +1,7 @@
+type,vehicle_category,total_registrations
+Non-Transport,2-Wheeler,1330947
+Non-Transport,4-Wheeler,187748
+Non-Transport,Other / Unclassified,136
+Transport,2-Wheeler,11251
+Transport,4-Wheeler,8467
+Transport,Other / Unclassified,0
